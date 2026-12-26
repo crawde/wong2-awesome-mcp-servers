@@ -24,6 +24,7 @@
 
 These servers aim to demonstrate MCP features and the TypeScript and Python SDKs.
 
+- **[ChartForge](https://github.com/crawde/chartforge-mcp)** - Generate publication-grade executive charts (Sankey, waterfall, waffle, 2x2 matrix, world maps) from CSV, JSON, plain English, or spreadsheet screenshots and export native editable 16:9 PowerPoint (`.pptx`) decks, SVG, PDF, and 2x PNG via [ChartForge](https://chartforgeai.com/muse).
 - **[Everything](https://github.com/modelcontextprotocol/servers/blob/main/src/everything)** - Reference / test server with prompts, resources, and tools
 - **[Fetch](https://github.com/modelcontextprotocol/servers/tree/main/src/fetch)** - Web content fetching and conversion for efficient LLM usage
 - **[Filesystem](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem)** - Secure file operations with configurable access controls
